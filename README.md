@@ -5,7 +5,7 @@
 # Şuayb Savcu
 **Junior AI / ML Developer** · Computer Vision · Deep Learning · Medical Imaging
 
-Computer Programming student (2nd year) based in Diyarbakır, Türkiye. I build ML projects end to end: data, model, evaluation and a usable demo.
+AI developer based in Diyarbakır, Türkiye. Currently building **Neuropixel**, a deep learning system for brain tumor segmentation from MRI (BraTS 2026). I build ML projects end to end: data, model, evaluation and a usable demo.
 
 ---
 
@@ -14,7 +14,6 @@ Computer Programming student (2nd year) based in Diyarbakır, Türkiye. I build 
 ```yaml
 Role:         AI / ML Developer @ Rocex Technology
 Community:    Happy Hacking Space · NASA Space Apps Diyarbakır Local Lead (2025)
-Education:    Computer Programming (Associate Degree), 2nd year
 Focus:        Computer vision, medical imaging, applied ML
 Working on:   Neuropixel — brain tumor segmentation (BraTS 2026), private repo
 ```
