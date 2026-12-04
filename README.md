@@ -2,78 +2,48 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=500&color=00D4FF&center=true&vCenter=true&width=700&lines=AI+DEVELOPER;MACHINE+LEARNING+%7C+IMAGE+PROCESSING;LARGE+LANGUAGE+MODELS+%7C+DEEP+LEARNING;BUILDING+INTELLIGENCE%2C+ONE+MODEL+AT+A+TIME" alt="Typing SVG" />
 </p>
 
+# Şuayb Savcu
+**Junior AI / ML Developer** · Computer Vision · Deep Learning · Medical Imaging
 
-# Suayb Savcu
-**AI Developer** · Machine Learning · Image Processing · LLM
+Computer Programming student (2nd year) based in Diyarbakır, Türkiye. I build ML projects end to end: data, model, evaluation and a usable demo.
 
 ---
 
 ## About
 
 ```yaml
-Role:            AI Developer
-Focus:           Machine Learning, Image Processing, LLMs, Deep Learning
-Education:       Computer Programming
-Current Project: Neuropixel — Advanced Tumor Diagnosis Algorithm
-                 Deep learning based brain tumor detection from MRI scans
-Affiliation:     Rocex Technology, Happy Hacking Space
-Stack:           Python, OpenCV, TensorFlow, PyTorch, scikit-learn
-                 NumPy, Pandas, HuggingFace, LangChain
-Domain:          Medical Image Processing & Machine Vision
-Interest:        AI-powered diagnostics, automated medical imaging,
-                 large language model fine-tuning, computer vision
+Role:         AI / ML Developer @ Rocex Technology
+Community:    Happy Hacking Space · NASA Space Apps Diyarbakır Local Lead (2025)
+Education:    Computer Programming (Associate Degree), 2nd year
+Focus:        Computer vision, medical imaging, applied ML
+Working on:   Neuropixel — brain tumor segmentation (BraTS 2026), private repo
 ```
+
+---
+
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**tarim-radar**](https://github.com/suaybsavcu/tarim-radar) | Wheat yield prediction from weather data. Time-based split, leakage fix, ablation and baseline comparison. | scikit-learn, pandas, SVR, Random Forest |
+| [**VoiceGuard**](https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-) | Audio classification with a CNN on mel spectrograms fused with MFCC features. | PyTorch, librosa |
+| [**TrafficVision**](https://github.com/suaybsavcu/TrafficVision) | Vehicle detection, tracking, counting and speed estimation from video. | YOLOv8, OpenCV |
+| [**CodeMentor-LLM**](https://github.com/suaybsavcu/-CodeMentor-LLM) | Early-stage RAG assistant: document ingestion and retrieval. | Python, embeddings |
 
 ---
 
 ## Tech Stack
 
 ```
-ML/DL:        Python · TensorFlow · PyTorch · scikit-learn · NumPy · Pandas
-Vision:       OpenCV · Image Processing · Feature Extraction · Segmentation
-LLM:          HuggingFace · Transformers · LangChain · Prompt Engineering
-DevOps:       Git · Linux · Google Cloud · Arduino
-Languages:    Python · JavaScript · C#
+ML / DL:     Python · PyTorch · scikit-learn · NumPy · Pandas
+Vision:      OpenCV · YOLOv8 (Ultralytics)
+Web / Apps:  JavaScript · TypeScript · Node.js · Firebase
+Tools:       Git · Linux · Google Colab
 ```
-
----
-
-## GitHub Stats
-
-```
-Commits:       ###
-Repos:         16
-Pull Requests: ###
-Issues:        ###
-```
-
-*Stats update automatically via GitHub Actions.*
-
----
-
-## Featured Project
-
-### Neuropixel
-Advanced tumor diagnosis algorithm using deep learning on brain MRI scans.
-Built with Python, TensorFlow, OpenCV for medical image preprocessing,
-segmentation, and classification. Achieves high accuracy on real clinical data.
-
----
-
-## Recent Activity
-
-<!--START_SECTION:activity-->
-*auto-updated via github-activity-readme*
-<!--END_SECTION:activity-->
 
 ---
 
 ## Connect
 
 - LinkedIn: [suaybsavcu](https://www.linkedin.com/in/suaybsavcu/)
-- Instagram: [@suaybsavcu](https://instagram.com/suaybsavcu)
 - Email: savcu21385@gmail.com
-
----
-
-*Building intelligence, one model at a time.*
