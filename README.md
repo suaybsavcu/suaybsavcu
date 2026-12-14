@@ -25,9 +25,9 @@ Working on:   Neuropixel — brain tumor segmentation (BraTS 2026), private repo
 | Project | What it does | Stack |
 |---|---|---|
 | [**tarim-radar**](https://github.com/suaybsavcu/tarim-radar) | Wheat yield prediction from weather data. Time-based split, leakage fix, ablation and baseline comparison. | scikit-learn, pandas, SVR, Random Forest |
-| [**VoiceGuard**](https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-) | Audio deepfake detection (real vs fake): CNN on mel spectrograms fused with MFCC features. Evaluation script (confusion matrix, F1, ROC-AUC), pytest suite, FastAPI endpoint. | PyTorch, librosa, FastAPI |
+| [**VoiceGuard**](https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-) | Audio deepfake detection (real vs fake): CNN on mel spectrograms fused with MFCC features. Waveform augmentation for training, evaluation script (confusion matrix, F1, ROC-AUC), pytest suite, FastAPI endpoint. | PyTorch, librosa, FastAPI |
 | [**TrafficVision**](https://github.com/suaybsavcu/TrafficVision) | Vehicle detection, centroid tracking, line counting and speed estimation from video, plus count-accuracy evaluation against manual counts. | YOLOv8, OpenCV, SQLite |
-| [**CodeMentor-LLM**](https://github.com/suaybsavcu/-CodeMentor-LLM) | Early-stage RAG assistant: document ingestion, retrieval with sources, and retrieval evaluation (hit@k, MRR). | Python, ChromaDB, sentence-transformers |
+| [**CodeMentor-LLM**](https://github.com/suaybsavcu/-CodeMentor-LLM) | Early-stage RAG assistant: document ingestion, retrieval with page-level sources, retrieval evaluation (hit@k, MRR) and cited LLM answers that skip the model when no relevant context is found. | Python, ChromaDB, sentence-transformers, Anthropic API |
 
 ---
 
