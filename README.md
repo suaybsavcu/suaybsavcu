@@ -22,12 +22,60 @@ Working on:   Neuropixel — brain tumor segmentation (BraTS 2026), private repo
 
 ## Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**tarim-radar**](https://github.com/suaybsavcu/tarim-radar) | Wheat yield prediction from weather data. Time-based split, leakage fix, ablation and baseline comparison. | scikit-learn, pandas, SVR, Random Forest |
-| [**VoiceGuard**](https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-) | Audio deepfake detection (real vs fake): CNN on mel spectrograms fused with MFCC features. Waveform augmentation and early stopping for training, evaluation script (confusion matrix, F1, ROC-AUC, EER with bootstrap confidence intervals, Brier score and calibration error), pytest suite, FastAPI endpoint. | PyTorch, librosa, FastAPI |
-| [**TrafficVision**](https://github.com/suaybsavcu/TrafficVision) | Vehicle detection, centroid tracking, direction-aware line counting and speed estimation from video, count-accuracy evaluation against manual counts and a Streamlit dashboard. | YOLOv8, OpenCV, SQLite, Streamlit |
-| [**CodeMentor-LLM**](https://github.com/suaybsavcu/-CodeMentor-LLM) | Early-stage RAG assistant: document ingestion, retrieval with page-level sources, retrieval evaluation (hit@k, MRR), answer-level citation and grounding rates on the same test set, cited LLM answers that skip the model when no relevant context is found, and a Streamlit chat UI. | Python, ChromaDB, sentence-transformers, Anthropic API, Streamlit |
+### [Akıllı Kavşak](https://github.com/suaybsavcu/akilli-kavsak)
+
+<a href="https://suaybsavcu.github.io/akilli-kavsak/"><img src="assets/akilli-kavsak.gif" alt="Akıllı Kavşak website: fixed-time and AI-controlled intersections side by side" width="100%"></a>
+
+A reinforcement learning traffic signal controller for an intersection in Diyarbakır, built with a Happy Hacking Space team. In simulation it cuts average waiting time per vehicle by 69% compared with a 42-second fixed-time signal. It does not yet beat a well-tuned 15-second fixed cycle.
+
+<sub>SUMO · DQN · stable-baselines3 · FastAPI · Next.js</sub> · [Live site](https://suaybsavcu.github.io/akilli-kavsak/)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/tarim-radar"><img src="assets/tarim-radar.jpg" alt="Tarım Radar website: a field outlined on a satellite image" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/tarim-radar">tarim-radar</a></h3>
+      <p>Irrigation planning for wheat fields: draw a field, get soil, Sentinel-2 NDVI and a daily FAO-56 water balance. Includes a wheat yield model with a time-based split, leakage fix, ablation and baseline comparison.</p>
+      <p><sub>scikit-learn · pandas · SVR · Random Forest</sub></p>
+      <p><a href="https://suaybsavcu.github.io/tarim-radar/">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/TrafficVision"><img src="assets/trafficvision.png" alt="Illustration: tracked vehicles crossing a counting line" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/TrafficVision">TrafficVision</a></h3>
+      <p>Vehicle detection, tracking, direction-aware line counting and speed estimation from video, with count accuracy checked against manual counts and a dashboard.</p>
+      <p><sub>YOLOv8 · OpenCV · SQLite · Streamlit</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-"><img src="assets/voiceguard.png" alt="Illustration: mel spectrogram and MFCC features feeding a real or fake classifier" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/VoiceGuard-Spektrogram-CNN-">VoiceGuard</a></h3>
+      <p>Audio deepfake detection: a CNN on mel spectrograms fused with MFCC features. Evaluation covers F1, ROC-AUC and EER with bootstrap confidence intervals, plus calibration.</p>
+      <p><sub>PyTorch · librosa · FastAPI</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/-CodeMentor-LLM"><img src="assets/codementor.png" alt="Illustration: a question answered with a cited source document" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/-CodeMentor-LLM">CodeMentor-LLM</a></h3>
+      <p>Early-stage RAG assistant for course material. Answers cite their sources, and the model is skipped when no relevant context is found. Retrieval and citation quality are measured on a test set.</p>
+      <p><sub>ChromaDB · sentence-transformers · Anthropic API · Streamlit</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/el-kontrol-muzik"><img src="assets/el-kontrol.png" alt="Illustration: 21 hand landmarks, with five open fingers starting a song" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/el-kontrol-muzik">el-kontrol-muzik</a></h3>
+      <p>Opens music with hand gestures from a webcam. Counts fingers by rule or with a k-NN classifier trained on hand landmarks you record yourself.</p>
+      <p><sub>MediaPipe · OpenCV · scikit-learn</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suaybsavcu/airscript"><img src="assets/airscript.jpg" alt="AIRscript website: a departure board of flight deal auctions" width="100%"></a>
+      <h3><a href="https://github.com/suaybsavcu/airscript">AIRscript</a></h3>
+      <p>Live auctions for access to cheap flight deals. The route stays hidden until the auction ends, and bids reach every screen in real time. The site runs a demo with sample data.</p>
+      <p><sub>Node.js · Express · Socket.io · SQLite · Stripe</sub></p>
+      <p><a href="https://suaybsavcu.github.io/airscript/">Live site</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
