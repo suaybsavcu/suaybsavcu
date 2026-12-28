@@ -56,8 +56,8 @@ A reinforcement learning traffic signal controller for an intersection in Diyarb
     <td width="50%" valign="top">
       <a href="https://github.com/suaybsavcu/-CodeMentor-LLM"><img src="assets/codementor.png" alt="Illustration: a question answered with a cited source document" width="100%"></a>
       <h3><a href="https://github.com/suaybsavcu/-CodeMentor-LLM">CodeMentor-LLM</a></h3>
-      <p>Early-stage RAG assistant for course material. Answers cite their sources, and the model is skipped when no relevant context is found. Retrieval and citation quality are measured on a test set.</p>
-      <p><sub>ChromaDB · sentence-transformers · Anthropic API · Streamlit</sub></p>
+      <p>Early-stage RAG assistant for course material. Answers cite their sources, and the model is skipped when no relevant context is found. Retrieval and citation quality are measured on a test set. Runs on Claude or on a local open-source model through Ollama.</p>
+      <p><sub>ChromaDB · sentence-transformers · Anthropic API · Ollama · Streamlit</sub></p>
     </td>
   </tr>
   <tr>
