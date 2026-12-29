@@ -42,7 +42,7 @@ A reinforcement learning traffic signal controller for an intersection in Diyarb
     <td width="50%" valign="top">
       <a href="https://github.com/suaybsavcu/TrafficVision"><img src="assets/trafficvision.png" alt="Illustration: tracked vehicles crossing a counting line" width="100%"></a>
       <h3><a href="https://github.com/suaybsavcu/TrafficVision">TrafficVision</a></h3>
-      <p>Vehicle detection, tracking, direction-aware line counting and speed estimation from video, with count accuracy checked against manual counts and a dashboard.</p>
+      <p>Vehicle detection, tracking, direction-aware line counting, speed estimation and hourly traffic flow from video, with a script that scores counts against manual counts and a dashboard.</p>
       <p><sub>YOLOv8 · OpenCV · SQLite · Streamlit</sub></p>
     </td>
   </tr>
