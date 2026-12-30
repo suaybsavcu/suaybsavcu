@@ -64,7 +64,7 @@ A reinforcement learning traffic signal controller for an intersection in Diyarb
     <td width="50%" valign="top">
       <a href="https://github.com/suaybsavcu/el-kontrol-muzik"><img src="assets/el-kontrol.png" alt="Illustration: 21 hand landmarks, with five open fingers starting a song" width="100%"></a>
       <h3><a href="https://github.com/suaybsavcu/el-kontrol-muzik">el-kontrol-muzik</a></h3>
-      <p>Opens music with hand gestures from a webcam. Counts fingers by rule or with a k-NN classifier trained on hand landmarks you record yourself.</p>
+      <p>Opens music with hand gestures from a webcam. Counts fingers by rule or with a k-NN classifier trained on hand landmarks you record yourself. A saved model can be scored on a separate recording (another person or setup) with a confusion matrix and the most frequent confusions.</p>
       <p><sub>MediaPipe · OpenCV · scikit-learn</sub></p>
     </td>
     <td width="50%" valign="top">
